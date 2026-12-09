@@ -1,0 +1,1920 @@
+{
+  "source": "https://camssoo.mn",
+  "capturedAt": "2026-12-09T06:07:59.955Z",
+  "sourceTotal": 85,
+  "categories": [
+    {
+      "id": 337471,
+      "name": "Эмэгтэй | Woman",
+      "parent": null,
+      "order": 0
+    },
+    {
+      "id": 337470,
+      "name": "Эрэгтэй | Man",
+      "parent": null,
+      "order": 1
+    }
+  ],
+  "products": [
+    {
+      "id": 1010633,
+      "name": "Дөрвөн улирлын гутал",
+      "sku": "2055152",
+      "path": "/products/1010633",
+      "shortDescription": "Ус цасны хамгаалалттай -Ул халтирахгүй -Хөлд ирэх ачааллыг багасгах 3D FLEX технологитой\nДаавуун+TPU+EVA",
+      "categories": [
+        337470,
+        337478
+      ],
+      "price": 269000,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/67f21dca-5278-4dbc-825d-06ae4ddb7ebf.png",
+        "https://cdn.zochil.shop/c07b5b6b-81d4-4200-8fa8-e722755aeecd.png",
+        "https://cdn.zochil.shop/2b749fc8-9dad-4999-b5a2-080f08e3c9e3.png",
+        "https://cdn.zochil.shop/a6fa540d-7832-4d60-b411-ef1e5155f7c7.png"
+      ]
+    },
+    {
+      "id": 1010632,
+      "name": "Дөрвөн улирлын гутал",
+      "sku": "2055151",
+      "path": "/products/1010632",
+      "shortDescription": "Ус цасны хамгаалалттай -Ул халтирахгүй -Хөлд ирэх ачааллыг багасгах 3D FLEX технологитой\nДаавуун+TPU+EVA",
+      "categories": [
+        337470,
+        337478
+      ],
+      "price": 269000,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/5bc2ce1c-d2b0-4716-9ee1-340356cde6bb.png",
+        "https://cdn.zochil.shop/762d77fa-833a-443e-a87c-9f506bd2244d.png",
+        "https://cdn.zochil.shop/dbad7f1e-f6af-45d4-b370-5137adf78743.png",
+        "https://cdn.zochil.shop/0f4b34c6-f7f6-4a54-a235-70581692583f.png",
+        "https://cdn.zochil.shop/d3328c91-f1c5-46b4-b873-703bd84fd68a.png"
+      ]
+    },
+    {
+      "id": 1010630,
+      "name": "Дөрвөн улирлын гутал",
+      "sku": "2055150",
+      "path": "/products/1010630",
+      "shortDescription": "Ус цасны хамгаалалттай -Ул халтирахгүй -Хөлд ирэх ачааллыг багасгах 3D FLEX технологитой\nДаавуун+TPU+EVA",
+      "categories": [
+        337470,
+        337478
+      ],
+      "price": 269000,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/ccc2472a-229e-4f08-be15-3a53c9c3ad79.png",
+        "https://cdn.zochil.shop/04d8629d-a842-48ee-b10e-9e4212d317a3.png",
+        "https://cdn.zochil.shop/202387cb-4421-4d56-93cf-ae1788536c2b.png",
+        "https://cdn.zochil.shop/242464a8-5599-4ad3-b01f-9d91aa249536.png",
+        "https://cdn.zochil.shop/decea288-5133-4c2c-9198-3ac28e05e536.png"
+      ]
+    },
+    {
+      "id": 934708,
+      "name": "Эмэгтэй хавар, намрын алхалтын гутал",
+      "sku": "66812256",
+      "path": "/products/934708",
+      "shortDescription": "Явган аяллын гутал\nХавар/Намар\nНийлэг\nЯгаан\nӨдөр тутам, Аялал",
+      "categories": [
+        337471,
+        337474,
+        337472
+      ],
+      "price": 165000,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/cb628c83-8d6c-4974-a4cc-369d64513a41.png",
+        "https://cdn.zochil.shop/a310466d-1213-4eb1-82d7-0e9d027181d4.png",
+        "https://cdn.zochil.shop/23e4893e-d1d9-4fcb-8a40-7e0448cc4f7e.png",
+        "https://cdn.zochil.shop/48eb781c-6195-4a38-8b9f-cba224389a23.png",
+        "https://cdn.zochil.shop/20e3f6c3-235a-43f9-abbf-b3e962cdd1fc.png",
+        "https://cdn.zochil.shop/54568a4c-b0ec-40f4-be66-640e98c45a6b.png"
+      ]
+    },
+    {
+      "id": 934691,
+      "name": "Эрэгтэй хавар, намрын алхалтын гутал",
+      "sku": "66812156",
+      "path": "/products/934691",
+      "shortDescription": "Эрэгтэй хавар, намрын алхалтын гутал",
+      "categories": [
+        337470,
+        337480,
+        337477
+      ],
+      "price": 165000,
+      "sale": null,
+      "featured": true,
+      "images": [
+        "https://cdn.zochil.shop/7823857e-ef99-408d-a05e-2e3d2837c0d1.jpg",
+        "https://cdn.zochil.shop/d43c1ec9-ac4c-411c-b64c-dbfb34f600cb.jpg",
+        "https://cdn.zochil.shop/1292c880-5bcd-471e-89b1-7f50856a67e6.png",
+        "https://cdn.zochil.shop/5e3f71c5-272b-414f-9490-b83547510fe6.png",
+        "https://cdn.zochil.shop/98d134be-0410-41f8-b5d0-d9cd68a5dc2c.jpg",
+        "https://cdn.zochil.shop/bbbb25ed-6cf9-477b-97fe-0add5e6b9a74.png",
+        "https://cdn.zochil.shop/6be9c8e8-f9b0-4b48-ae9b-ba05affde522.png"
+      ]
+    },
+    {
+      "id": 984774,
+      "name": "Арьсан өвлийн гутал",
+      "sku": "66852252",
+      "path": "/products/984774",
+      "shortDescription": "-Нэхий дотортой\n-Арьсан материалтай\n-Хөнгөн, хөлд эвтэйхэн\n-Ул халтирахгүй\n-Ус,цасны хамгаалалттай",
+      "categories": [
+        337471,
+        350757
+      ],
+      "price": 255000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/d67791a7-6011-4e54-a29c-e6428ff2cbc8.png",
+        "https://cdn.zochil.shop/47ff804a-02d3-4d79-8613-98a2089e92a5.png",
+        "https://cdn.zochil.shop/c01ad08a-1311-40d7-9676-7c230c286a41.png",
+        "https://cdn.zochil.shop/a836d937-901a-4da5-93ea-1aa95ce3e224.png"
+      ]
+    },
+    {
+      "id": 984773,
+      "name": "Арьсан өвлийн гутал",
+      "sku": "66846120A",
+      "path": "/products/984773",
+      "shortDescription": "-Нэхий дотортой\n-Арьсан материалтай\n-Хөнгөн, хөлд эвтэйхэн\n-Ул халтирахгүй\n-Ус,цасны хамгаалалттай",
+      "categories": [
+        337470,
+        350756
+      ],
+      "price": 260000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/b3ef8d95-475a-4f74-a874-ce7f7578efaa.png",
+        "https://cdn.zochil.shop/c3c0d877-8c06-40d3-850a-e3d7a4cd046d.png",
+        "https://cdn.zochil.shop/0abd9cfa-b05b-41ef-91fe-493dee78344e.png",
+        "https://cdn.zochil.shop/8f1cba25-c86d-4ac4-99ef-bb42b59fe0e6.png"
+      ]
+    },
+    {
+      "id": 984772,
+      "name": "Арьсан өвлийн гутал",
+      "sku": "66846118A",
+      "path": "/products/984772",
+      "shortDescription": "-Нэхий дотортой\n-Арьсан материалтай\n-Хөнгөн, хөлд эвтэйхэн\n-Ул халтирахгүй\n-Ус,цасны хамгаалалттай",
+      "categories": [
+        337470,
+        350756
+      ],
+      "price": 260000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/54c68641-6523-4a6d-b5cf-187a0936400b.png",
+        "https://cdn.zochil.shop/087b864c-62b1-423b-b8cb-c20998172421.jpg",
+        "https://cdn.zochil.shop/8c10d4aa-d401-47ee-9036-0b97b9782682.png",
+        "https://cdn.zochil.shop/4f32d871-8682-4931-99d0-0879ac906db1.png"
+      ]
+    },
+    {
+      "id": 984771,
+      "name": "Арьсан автомат үдээстэй өвлийн гутал",
+      "sku": "66837182",
+      "path": "/products/984771",
+      "shortDescription": "-Нэхий дотортой\n-Арьсан материалтай\n-Хөнгөн, хөлд эвтэйхэн\n-Ул халтирахгүй\n-Ус,цасны хамгаалалттай",
+      "categories": [
+        337471,
+        350757,
+        337470,
+        350756
+      ],
+      "price": 260000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/b6f3a55a-1b9c-4cf3-b242-581c0b789e9c.png",
+        "https://cdn.zochil.shop/09e0cecc-ad96-41fa-920c-f9bd0b63fa9b.png",
+        "https://cdn.zochil.shop/fbf79bc2-86bb-40de-bd91-2a0270e3d5f5.png",
+        "https://cdn.zochil.shop/95dff86b-2494-4a66-89b7-e2bb4bd47589.jpg"
+      ]
+    },
+    {
+      "id": 984770,
+      "name": "Арьсан автомат үдээстэй өвлийн гутал",
+      "sku": "66837183",
+      "path": "/products/984770",
+      "shortDescription": "-Нэхий дотортой\n-Арьсан материалтай\n-Хөнгөн, хөлд эвтэйхэн\n-Ул халтирахгүй\n-Ус,цасны хамгаалалттай",
+      "categories": [
+        337471,
+        350757,
+        337470,
+        350756
+      ],
+      "price": 260000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/0d3ecca6-4d00-449c-b06c-8a0e3cf73b86.jpg",
+        "https://cdn.zochil.shop/08011c15-be51-43c0-ab9f-edcc4b6c7997.jpg",
+        "https://cdn.zochil.shop/50530dfb-10ce-42b5-b202-105c2f3fb1ca.jpg",
+        "https://cdn.zochil.shop/60e68ff9-fec1-49fb-bee0-098ab893ed95.jpg"
+      ]
+    },
+    {
+      "id": 984768,
+      "name": "Арьсан өвлийн гутал",
+      "sku": "66838236",
+      "path": "/products/984768",
+      "shortDescription": "-Нэхий дотортой\n-Арьсан материалтай\n-Хөнгөн, хөлд эвтэйхэн\n-Ул халтирахгүй\n-Ус,цасны хамгаалалттай",
+      "categories": [
+        337471,
+        350757
+      ],
+      "price": 260000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/f5f4e742-f0a9-410e-a43c-16cd97094be3.jpg",
+        "https://cdn.zochil.shop/9e936e57-347a-488e-b80a-8a1467b6288b.jpg",
+        "https://cdn.zochil.shop/28bf0531-e759-44bd-a2da-be9e57537f6c.jpg",
+        "https://cdn.zochil.shop/8d476738-3bcb-4ef4-8360-4efaef661d17.jpg"
+      ]
+    },
+    {
+      "id": 984767,
+      "name": "Арьсан өвлийн гутал",
+      "sku": "66838138",
+      "path": "/products/984767",
+      "shortDescription": "-Нэхий дотортой\n-Арьсан материалтай\n-Хөнгөн, хөлд эвтэйхэн\n-Ул халтирахгүй\n-Ус,цасны хамгаалалттай",
+      "categories": [
+        337471,
+        350757,
+        337470,
+        350756
+      ],
+      "price": 260000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/1083dfb9-f431-4b82-a18d-7d1c4234c3cc.jpg",
+        "https://cdn.zochil.shop/67a5f89f-a18a-4402-82fa-5103cb9e120c.jpg",
+        "https://cdn.zochil.shop/e3067a0d-e088-4dac-8a49-1d11623be4d7.jpg",
+        "https://cdn.zochil.shop/0e42226a-6780-4daa-9be6-cd61feb3aab0.jpg"
+      ]
+    },
+    {
+      "id": 984766,
+      "name": "Арьсан өвлийн гутал",
+      "sku": "66838137",
+      "path": "/products/984766",
+      "shortDescription": "-Нэхий дотортой\n-Арьсан материалтай\n-Хөнгөн, хөлд эвтэйхэн\n-Ул халтирахгүй\n-Ус,цасны хамгаалалттай",
+      "categories": [
+        337471,
+        350757,
+        337470,
+        350756
+      ],
+      "price": 260000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/c8f21e15-7c4e-4b19-a646-5925afffc911.jpg",
+        "https://cdn.zochil.shop/bf4fbd4e-068c-4057-afb2-aad5e081e50e.jpg",
+        "https://cdn.zochil.shop/08171438-287a-489e-87cb-f05f42abd439.jpg",
+        "https://cdn.zochil.shop/88bde4ec-8029-490a-82d9-eaa012951aea.jpg"
+      ]
+    },
+    {
+      "id": 984765,
+      "name": "Арьсан өвлийн гутал",
+      "sku": "66833158",
+      "path": "/products/984765",
+      "shortDescription": "-Нэхий дотортой\n-Арьсан материалтай\n-Хөнгөн, хөлд эвтэйхэн\n-Ул халтирахгүй\n-Ус,цасны хамгаалалттай",
+      "categories": [
+        337471,
+        350757,
+        337470,
+        350756
+      ],
+      "price": 240000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/7b283768-edf0-4e95-bd57-a1c471655e36.png",
+        "https://cdn.zochil.shop/8ec2e336-7e1e-4dd1-b4c9-8bcb4f5f1598.png",
+        "https://cdn.zochil.shop/b762b8cc-11fc-456f-a598-d3e276e5e608.png",
+        "https://cdn.zochil.shop/c71c30e4-348c-4935-a720-57b323665fc2.png"
+      ]
+    },
+    {
+      "id": 984745,
+      "name": "Арьсан автомат үдээстэй өвлийн гутал",
+      "sku": "66853153",
+      "path": "/products/984745",
+      "shortDescription": "-Нэхий дотортой\n-Арьсан материалтай\n-Хөнгөн, хөлд эвтэйхэн\n-Ул халтирахгүй\n-Ус,цасны хамгаалалттай",
+      "categories": [
+        337471,
+        350757,
+        337470,
+        350756
+      ],
+      "price": 240000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/4d08155a-6065-44d8-95de-122e6fb94e1e.png",
+        "https://cdn.zochil.shop/3bffb680-e5c8-495d-8211-af3baf632999.png",
+        "https://cdn.zochil.shop/331b9db2-dc17-42cd-a8cd-7d2dabcd3511.png",
+        "https://cdn.zochil.shop/ff3d9fd0-7bb8-457e-8d85-77e49b53a4d1.png"
+      ]
+    },
+    {
+      "id": 984740,
+      "name": "Автомат үдээстэй өвлийн гутал",
+      "sku": "6739131",
+      "path": "/products/984740",
+      "shortDescription": "-Үстэй дотортой\n-Хөнгөн, хөлд эвтэйхэн\n-Арчиж цэвэрлэхэд хялбар\n-Ул халтирахгүй\n-Ус,цасны хамгаалалттай",
+      "categories": [
+        337470,
+        350756
+      ],
+      "price": 180000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/f1c15b6d-c39b-4805-9f88-0234c18be7d1.jpg",
+        "https://cdn.zochil.shop/9c4281dd-1f46-48ca-9c6b-28fa3f44fdb0.jpg",
+        "https://cdn.zochil.shop/590917b0-e645-48dc-b3a4-02cf3174508c.jpg",
+        "https://cdn.zochil.shop/b8a39cdf-1f9b-46a9-9a92-9d134c1f5e64.jpg"
+      ]
+    },
+    {
+      "id": 984735,
+      "name": "Арьсан өвлийн гутал",
+      "sku": "66852253",
+      "path": "/products/984735",
+      "shortDescription": "-Нэхий дотортой\n-Арьсан материалтай\n-Хөнгөн, хөлд эвтэйхэн\n-Ул халтирахгүй\n-Ус,цасны хамгаалалттай",
+      "categories": [
+        337471,
+        350757
+      ],
+      "price": 255000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/fe384a56-8b50-44fa-9130-13d8e607a0d7.png",
+        "https://cdn.zochil.shop/597d12aa-1d8e-49da-8039-e581d3886ca8.png",
+        "https://cdn.zochil.shop/f22bcc9f-52af-4f56-b196-f9bf6483dc65.png",
+        "https://cdn.zochil.shop/a859a9ff-6f81-4eb9-ba80-2c1c3762db98.png"
+      ]
+    },
+    {
+      "id": 984734,
+      "name": "Арьсан өвлийн гутал",
+      "sku": "66852152",
+      "path": "/products/984734",
+      "shortDescription": "-Нэхий дотортой\n-Арьсан материалтай\n-Хөнгөн, хөлд эвтэйхэн\n-Ул халтирахгүй\n-Ус,цасны хамгаалалттай",
+      "categories": [
+        337470,
+        350756
+      ],
+      "price": 255000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/2cb7088a-ec3a-4578-a88c-30f710a221fb.png",
+        "https://cdn.zochil.shop/a8d8f25e-359c-4f68-a09e-5a520ed2c5e1.png",
+        "https://cdn.zochil.shop/97196c87-91e4-4d16-b10c-5aaa3b0b6b8a.png",
+        "https://cdn.zochil.shop/087c4f67-e2b2-449a-87c1-4363f8d02fad.png"
+      ]
+    },
+    {
+      "id": 984335,
+      "name": "Автомат үдээстэй өвлийн гутал",
+      "sku": "6735113",
+      "path": "/products/984335",
+      "shortDescription": "-Үстэй дотортой\n-Хөнгөн, хөлд эвтэйхэн\n-Арчиж цэвэрлэхэд хялбар\n-Ул халтирахгүй",
+      "categories": [
+        350756,
+        337470
+      ],
+      "price": 190000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/c899220f-9860-48ed-9b19-2d729543d3d2.jpg",
+        "https://cdn.zochil.shop/c854cb0a-6b9e-4b46-a955-8dc5202ebf7f.jpg",
+        "https://cdn.zochil.shop/623e235e-9779-409f-862a-5ad17bd83d4c.jpg",
+        "https://cdn.zochil.shop/a2e18870-0ca9-4e97-8f9a-0e79a0665860.jpg",
+        "https://cdn.zochil.shop/536ed86b-60ca-42c4-8812-77e81058e47c.jpg"
+      ]
+    },
+    {
+      "id": 984333,
+      "name": "Эрэгтэй өвлийн гутал",
+      "sku": "6755153",
+      "path": "/products/984333",
+      "shortDescription": "-Үстэй дотортой\n-Хөнгөн\n-Хөлд эвтэйхэн\n-Ул халтирахгүй",
+      "categories": [
+        337470,
+        350756
+      ],
+      "price": 180000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/85c84316-2628-4fed-a8d2-77846ab31fda.jpg",
+        "https://cdn.zochil.shop/1142aecb-fe5b-4cc7-9d0f-a06e506110a9.jpg",
+        "https://cdn.zochil.shop/5a88eaa8-0db6-4649-9d07-2c78e65743b4.jpg",
+        "https://cdn.zochil.shop/89689d1d-3cd3-4056-bdfd-d6d1b3d5a711.jpg"
+      ]
+    },
+    {
+      "id": 984332,
+      "name": "Эрэгтэй өвлийн гутал",
+      "sku": "6755152",
+      "path": "/products/984332",
+      "shortDescription": "-Үстэй дотортой\n-Хөнгөн\n-Хөлд эвтэйхэн\n-Ул халтирахгүй",
+      "categories": [
+        350756,
+        337470
+      ],
+      "price": 180000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/3eb77c1f-6033-4a37-9587-b1f884733ed5.jpg",
+        "https://cdn.zochil.shop/28d3b532-f630-475e-afb9-e3b57e49b8a4.jpg",
+        "https://cdn.zochil.shop/5f7b2710-73e7-495d-99bb-5802af645352.jpg",
+        "https://cdn.zochil.shop/16f60f53-9389-4a51-a5bd-dd0549a7c240.jpg"
+      ]
+    },
+    {
+      "id": 963557,
+      "name": "Дөрвөн улирлын гутал",
+      "sku": "66853155",
+      "path": "/products/963557",
+      "shortDescription": "Богино түрийтэй гутал\nХүйс: Эр/Эм\nУлирал: Бүх улирал\nМатериал: Нийлэг\nЕрөнхий өнгө: Хар\nЗориулалт: Өдөр тутам",
+      "categories": [
+        337471,
+        337474,
+        337470,
+        337478
+      ],
+      "price": 190000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/5e389b7f-9294-4a24-ada4-2dbd739270ad.png",
+        "https://cdn.zochil.shop/e2d0a0f6-62d2-4cf2-9c2a-a0fd5df4758c.png",
+        "https://cdn.zochil.shop/bdb52839-d1a5-49a5-a97b-01e892d2ec82.png",
+        "https://cdn.zochil.shop/414e8981-da0f-41bf-a9f3-a3ac97a9f254.png"
+      ]
+    },
+    {
+      "id": 963555,
+      "name": "Дөрвөн улирлын гутал",
+      "sku": "66833159",
+      "path": "/products/963555",
+      "shortDescription": "Богино түрийтэй гутал\nХүйс: Эр/Эм\nУлирал: Бүх улирал\nМатериал: Нийлэг\nЕрөнхий өнгө: Хар\nЗориулалт: Өдөр тутам",
+      "categories": [
+        337471,
+        337474,
+        337470,
+        337480,
+        337478
+      ],
+      "price": 190000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/6f392ca8-c6cd-40ad-9a3d-3cef6a16daaa.png",
+        "https://cdn.zochil.shop/5f62d762-4db2-4981-86ec-dabc98b8dee3.png",
+        "https://cdn.zochil.shop/c0befe41-f92b-41a8-91ad-6cf1a3866a4f.png",
+        "https://cdn.zochil.shop/99851fa7-b7fc-4525-af4f-02b703cd6232.png",
+        "https://cdn.zochil.shop/297dba5c-342a-4ee4-aff2-6cbbefc18175.png",
+        "https://cdn.zochil.shop/90ee7018-e2f2-4e44-9e35-bc4b321bac2f.png"
+      ]
+    },
+    {
+      "id": 954927,
+      "name": "Дөрвөн улирлын гутал",
+      "sku": "66841172",
+      "path": "/products/954927",
+      "shortDescription": "Богино түрийтэй гутал\nХүйс: Эр/Эм\nУлирал: Бүх улирал\nМатериал: Нийлэг\nЕрөнхий өнгө: Цэнхэр\nЗориулалт: Өдөр тутам",
+      "categories": [
+        337471,
+        337470,
+        337474,
+        337478
+      ],
+      "price": 200000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/e3a966b2-600f-43b9-b9d9-e9930a504159.jpg",
+        "https://cdn.zochil.shop/4cec61ab-cf2a-49fb-96f7-cf1eb09b2531.jpg",
+        "https://cdn.zochil.shop/f1ef95c7-97c8-45c0-b28d-43b051b68bbf.jpg",
+        "https://cdn.zochil.shop/fbb229ba-a09a-4d86-a4c2-6871c886bed0.jpg"
+      ]
+    },
+    {
+      "id": 954917,
+      "name": "Дөрвөн улирлын гутал",
+      "sku": "66841168",
+      "path": "/products/954917",
+      "shortDescription": "Богино түрийтэй гутал\nХүйс: Эр/Эм\nУлирал: Бүх улирал\nМатериал:Нийлэг\nЕрөнхий өнгө: Хар\nЗориулалт: Өдөр тутам",
+      "categories": [
+        337470,
+        337478,
+        337471,
+        337474
+      ],
+      "price": 200000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/947b3685-6fac-4089-9282-392aa30f6a15.jpg",
+        "https://cdn.zochil.shop/14d6cabf-1cee-4ae7-8a0c-bacbae8662b2.jpg",
+        "https://cdn.zochil.shop/0c86099b-080f-444a-9f92-9b222d5c1bd1.jpg",
+        "https://cdn.zochil.shop/81c8831e-88ee-4738-8215-426b596f607b.jpg"
+      ]
+    },
+    {
+      "id": 954904,
+      "name": "Дөрвөн улирлын гутал",
+      "sku": "66837187",
+      "path": "/products/954904",
+      "shortDescription": "Богино түрийтэй гутал\nХүйс: Эр/Эм\nУлирал: Бүх улирал\nМатериал:Нийлэг\nЕрөнхий өнгө: Ногоон\nЗориулалт: Өдөр тутам",
+      "categories": [
+        337471,
+        337474,
+        337470,
+        337478
+      ],
+      "price": 200000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/c35bed76-5bf9-4515-9c20-1e6c6c4b5f05.jpg",
+        "https://cdn.zochil.shop/3d0ab17b-c726-45ff-883f-87f273de6ea4.jpg",
+        "https://cdn.zochil.shop/9056a4be-52c2-4868-964d-01cc0228466e.jpg",
+        "https://cdn.zochil.shop/01c40337-3637-4da0-ae1a-32be3d61ce74.jpg"
+      ]
+    },
+    {
+      "id": 954890,
+      "name": "Дөрвөн улирлын гутал",
+      "sku": "66837186",
+      "path": "/products/954890",
+      "shortDescription": "Богино түрийтэй гутал\nХүйс: Эр/Эм\nУлирал: Бүх улирал\nМатериал: Нийлэг\nЕрөнхий өнгө: Хар\nЗориулалт: Өдөр тутам",
+      "categories": [
+        337471,
+        337470,
+        337474,
+        337478
+      ],
+      "price": 200000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/c04ba607-97eb-423f-9f5a-838642f8e01e.jpg",
+        "https://cdn.zochil.shop/cb2fea1d-105b-4cc2-bb7a-8f6d65865d1e.jpg",
+        "https://cdn.zochil.shop/1d4d4634-4915-4c78-a444-c5e2d2644b47.jpg",
+        "https://cdn.zochil.shop/1bc5aa11-9f02-42eb-bf88-f5115633ed0d.jpg"
+      ]
+    },
+    {
+      "id": 954889,
+      "name": "Хавар, намрын алхалтын гутал",
+      "sku": "66877132",
+      "path": "/products/954889",
+      "shortDescription": "Богино түрийтэй гутал\nХүйс: Эр/Эм\nУлирал: Хавар/Намар\nМатериал: Нийлэг\nЕрөнхий өнгө: Хар\nЗориулалт: Өдөр тутам",
+      "categories": [
+        337471,
+        337470,
+        337474,
+        337478
+      ],
+      "price": 165000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/dbf0e1bd-e084-4f15-9f56-0ee2c8b8893a.jpg",
+        "https://cdn.zochil.shop/ca8a5046-4bd3-4bd2-b652-9160c3df3479.jpg",
+        "https://cdn.zochil.shop/acaa6310-75dd-4c99-a1c7-fd94a7984d6e.jpg",
+        "https://cdn.zochil.shop/cef9e486-3918-473a-95f2-6f37818102ab.jpg"
+      ]
+    },
+    {
+      "id": 934833,
+      "name": "Дөрвөн улирлын гутал",
+      "sku": "66845117",
+      "path": "/products/934833",
+      "shortDescription": "Өдөр тутам, Явган аяллын гутал\n4 улирлын\nУсны хамгаалалттай\nХөнгөхөн\nХөлд эвтэйхэн\nАрчиж цэвэрлэхэд хялбар\nУл халтирахгүй",
+      "categories": [
+        337471,
+        337474,
+        337470,
+        337478
+      ],
+      "price": 175000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/0fdc3508-787f-49f9-abdc-a77d06a4d0bd.png",
+        "https://cdn.zochil.shop/5f84b602-0c31-4e69-9fca-1af83f4b6c79.png",
+        "https://cdn.zochil.shop/29072307-8511-4039-af96-b782db3a361b.png",
+        "https://cdn.zochil.shop/1fd110b0-dedd-4418-a3a9-764bac011fc3.png"
+      ]
+    },
+    {
+      "id": 934823,
+      "name": "Дөрвөн улирлын гутал",
+      "sku": "66845116",
+      "path": "/products/934823",
+      "shortDescription": "Өдөр тутам, Явган аяллын гутал\n4 улирлын\nУсны хамгаалалттай\nХөнгөхөн\nХөлд эвтэйхэн\nАрчиж цэвэрлэхэд хялбар\nУл халтирахгүй",
+      "categories": [
+        337471,
+        337474,
+        337470,
+        337478
+      ],
+      "price": 175000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/a523c50d-e936-4aa8-9126-e287b4748dcc.png",
+        "https://cdn.zochil.shop/b9e4c729-ab3a-447d-ba1b-106fc4a1ae7f.png",
+        "https://cdn.zochil.shop/8f51ba48-f570-4f88-a5af-23ded44b863e.png",
+        "https://cdn.zochil.shop/8add9566-5c44-4f01-9425-a999d9e78150.png"
+      ]
+    },
+    {
+      "id": 934819,
+      "name": "Дөрвөн улирлын гутал",
+      "sku": "66872115",
+      "path": "/products/934819",
+      "shortDescription": "Өдөр тутам, Явган аяллын гутал\n4 улирлын\nУсны хамгаалалттай\nХөнгөхөн\nХөлд эвтэйхэн\nАрчиж цэвэрлэхэд хялбар\nУл халтирахгүй",
+      "categories": [
+        337471,
+        337474,
+        337470,
+        337478
+      ],
+      "price": 170000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/7ab41d8a-752f-4e8b-8c5c-c5a3c9a1cdd9.png",
+        "https://cdn.zochil.shop/ff0020bf-376d-4714-b778-411934c73e17.png",
+        "https://cdn.zochil.shop/e275a943-7417-40e1-8253-7174d961eefe.png",
+        "https://cdn.zochil.shop/b4c517d7-d51c-43c2-9c38-a8e316cc7c20.png"
+      ]
+    },
+    {
+      "id": 934815,
+      "name": "Дөрвөн улирлын гутал",
+      "sku": "66867112",
+      "path": "/products/934815",
+      "shortDescription": "Өдөр тутам, Явган аяллын гутал\n4 улирлын\nУсны хамгаалалттай\nХөнгөхөн\nХөлд эвтэйхэн\nАрчиж цэвэрлэхэд хялбар\nУл халтирахгүй",
+      "categories": [
+        337471,
+        337474,
+        337470,
+        337478,
+        337477
+      ],
+      "price": 175000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/3a60038f-06e4-45e2-8a88-784a8e2530c3.jpg",
+        "https://cdn.zochil.shop/99c2913c-4a7a-4e87-9d0e-2fc19417839d.png",
+        "https://cdn.zochil.shop/324353a1-4193-4843-aaff-2348d77ad0ee.png",
+        "https://cdn.zochil.shop/a1de4293-9c5b-44a7-bb9d-8d291384bf1c.png"
+      ]
+    },
+    {
+      "id": 934806,
+      "name": "Дөрвөн улирлын гутал",
+      "sku": "66867110",
+      "path": "/products/934806",
+      "shortDescription": "Өдөр тутам, Явган аяллын гутал\n4 улирлын\nУсны хамгаалалттай\nХөнгөхөн\nХөлд эвтэйхэн\nАрчиж цэвэрлэхэд хялбар\nУл халтирахгүй",
+      "categories": [
+        337471,
+        337474,
+        337470,
+        337480,
+        337478
+      ],
+      "price": 175000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/0bd92907-6393-4a07-a57b-1484ebb7007a.png",
+        "https://cdn.zochil.shop/411cd39b-1895-4063-ab02-b4b0d5f8e6c6.png",
+        "https://cdn.zochil.shop/f610358d-00af-4d5a-b52c-05c2156a1fd1.png",
+        "https://cdn.zochil.shop/8acf728a-c066-404f-9b93-27a1d762dcb9.png"
+      ]
+    },
+    {
+      "id": 934775,
+      "name": "Эмэгтэй хавар, намрын алхалтын гутал",
+      "sku": "66866121",
+      "path": "/products/934775",
+      "shortDescription": "Явган аяллын гутал\nХавар/Намар\nӨдөр тутам, Аялал\nХөнгөхөн\nХөлд эвтэйхэн\nАрчиж цэвэрлэхэд хялбар\nУл халтирахгүй",
+      "categories": [
+        337471,
+        337474,
+        337472
+      ],
+      "price": 160000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/99fa09ea-5770-451b-bbaf-ee2be193d56d.png",
+        "https://cdn.zochil.shop/b304851e-bc0b-4070-a0ef-c4ab5e79f2cb.png",
+        "https://cdn.zochil.shop/0964a8b4-afe9-469d-8a8f-2130a75e0bbb.png",
+        "https://cdn.zochil.shop/9c61549f-8320-420b-a011-24607c9eec90.png",
+        "https://cdn.zochil.shop/5307c3cc-e357-4060-92b0-b2d7517f309f.png",
+        "https://cdn.zochil.shop/fca5a070-affc-4cfd-a4dc-6f99c91f5340.png",
+        "https://cdn.zochil.shop/14d6afa0-e030-4f68-9b83-5acc657e5948.png"
+      ]
+    },
+    {
+      "id": 934763,
+      "name": "Эрэгтэй хавар, намрын гутал",
+      "sku": "6757162",
+      "path": "/products/934763",
+      "shortDescription": "Явган аяллын гутал\nХавар/Намар\nӨдөр тутам, Аялал\nУсны хамгаалалттай\nХөнгөхөн\nХөлд эвтэйхэн\nАрчиж цэвэрлэхэд хялбар\nУл халтирахгүй",
+      "categories": [
+        337470,
+        337480,
+        337478,
+        337477
+      ],
+      "price": 150000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/2ce06696-9b9f-4906-bd19-03d0c784b4a4.jpg",
+        "https://cdn.zochil.shop/0dd076fe-b5c4-4e70-a0c8-7dd920e16abf.jpg",
+        "https://cdn.zochil.shop/f5397e17-0cbf-4282-b21e-42a87793610d.jpg",
+        "https://cdn.zochil.shop/e19db2aa-d1df-4122-a9d3-d04bbce0d379.jpg",
+        "https://cdn.zochil.shop/883552bd-dd1e-4e3c-a662-aac8aadf4c27.jpg",
+        "https://cdn.zochil.shop/2b5bff52-0bea-4eba-bdbf-a22d332ee052.jpg"
+      ]
+    },
+    {
+      "id": 934751,
+      "name": "Эрэгтэй хавар, намрын гутал",
+      "sku": "6757161",
+      "path": "/products/934751",
+      "shortDescription": "Явган аяллын гутал\nХавар/Намар\nӨдөр тутам, Аялал\nУсны хамгаалалттай\nХөнгөхөн\nХөлд эвтэйхэн\nАрчиж цэвэрлэхэд хялбар\nУл халтирахгүй",
+      "categories": [
+        337470,
+        337480,
+        337477,
+        337478
+      ],
+      "price": 150000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/c439755c-7e3b-40db-a698-e7673d9660e2.jpg",
+        "https://cdn.zochil.shop/a31ba812-0b84-4091-8dd8-7d4ba54c9ca8.jpg",
+        "https://cdn.zochil.shop/24415591-b215-41e8-8e28-f65bfe663439.jpg",
+        "https://cdn.zochil.shop/99644d0b-7479-4721-8443-eaf9c8ccc2d7.jpg",
+        "https://cdn.zochil.shop/126c16b6-c404-4bfa-9e01-1f4c7f92a8bd.jpg",
+        "https://cdn.zochil.shop/412a9bfb-d246-4c5b-b07f-df6c85f8ad2b.jpg"
+      ]
+    },
+    {
+      "id": 934748,
+      "name": "Эмэгтэй хавар, намрын гутал",
+      "sku": "66865218",
+      "path": "/products/934748",
+      "shortDescription": "Явган аяллын гутал\nХавар/Намар\nӨдөр тутам, Аялал\nУсны хамгаалалттай\nХөнгөхөн\nХөлд эвтэйхэн\nАрчиж цэвэрлэхэд хялбар\nУл халтирахгүй",
+      "categories": [
+        337471,
+        337474,
+        337472
+      ],
+      "price": 160000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/8701fad4-5702-46f2-9cc0-dddfd4f5e4bf.png",
+        "https://cdn.zochil.shop/a657a94a-8afd-403d-ad33-1ec59cee71c0.png",
+        "https://cdn.zochil.shop/96fb3079-a576-4246-9d00-57a92f17c905.png",
+        "https://cdn.zochil.shop/155909ba-6a26-4113-8fef-b00222d649be.png",
+        "https://cdn.zochil.shop/94afd265-c795-4cc2-9360-f74111ca0809.png",
+        "https://cdn.zochil.shop/176bdbb4-d48c-49b2-8795-608147582a82.png",
+        "https://cdn.zochil.shop/0039f402-d60d-423c-9105-e60f3c489cf0.png"
+      ]
+    },
+    {
+      "id": 934746,
+      "name": "Эмэгтэй хавар, намрын гутал",
+      "sku": "66865217",
+      "path": "/products/934746",
+      "shortDescription": "Явган аяллын гутал\nХавар/Намар\nӨдөр тутам, Аялал\nУсны хамгаалалттай\nХөнгөхөн\nХөлд эвтэйхэн\nАрчиж цэвэрлэхэд хялбар\nУл халтирахгүй",
+      "categories": [
+        337471,
+        337474,
+        337472
+      ],
+      "price": 160000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/bc1a8132-430d-4b77-a544-89c3f14dfe1a.png",
+        "https://cdn.zochil.shop/af5f7133-1bdb-4886-b294-c1056baa35b3.png"
+      ]
+    },
+    {
+      "id": 934731,
+      "name": "Эрэгтэй хавар, намрын гутал",
+      "sku": "66865118",
+      "path": "/products/934731",
+      "shortDescription": "Явган аяллын гутал\nХавар/Намар\nӨдөр тутам, Аялал\nУсны хамгаалалттай\nХөнгөхөн\nХөлд эвтэйхэн\nАрчиж цэвэрлэхэд хялбар\nУл халтирахгүй",
+      "categories": [
+        337470,
+        337480,
+        337477,
+        337478
+      ],
+      "price": 160000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/30aa10b6-bcc0-47d1-8ff4-8c00e014f6df.png",
+        "https://cdn.zochil.shop/de5c8c76-1af3-4554-aeab-aa368aee6ca1.png",
+        "https://cdn.zochil.shop/e65fb9c0-0b69-4e55-b526-a5bcef3dda5a.png",
+        "https://cdn.zochil.shop/a0b9bc14-7343-47f8-b5af-ee128457291f.png",
+        "https://cdn.zochil.shop/bb98ba79-5f8d-4762-9078-fcf00462dd39.png",
+        "https://cdn.zochil.shop/a12db2ab-a410-4719-9b13-145042e63b51.jpg"
+      ]
+    },
+    {
+      "id": 934726,
+      "name": "Эрэгтэй хавар, намрын гутал",
+      "sku": "66865117",
+      "path": "/products/934726",
+      "shortDescription": "-Усны хамгаалалттай\n-Хөнгөхөн\n-Хөлд эвтэйхэн\n-Арчиж цэвэрлэхэд хялбар\n-Ул халтирахгүй",
+      "categories": [
+        337470,
+        337480,
+        337477,
+        337478
+      ],
+      "price": 160000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/72b12e2b-122f-46f3-8abc-cc0e60f09b00.png",
+        "https://cdn.zochil.shop/966861a3-6e58-437f-8605-71b0f8d6669c.png",
+        "https://cdn.zochil.shop/85fb2b77-805c-42b0-9665-2d7a283654ff.png"
+      ]
+    },
+    {
+      "id": 934697,
+      "name": "Эрэгтэй хавар, намрын алхалтын гутал",
+      "sku": "66812158",
+      "path": "/products/934697",
+      "shortDescription": "Явган аяллын гутал\nХавар/Намар\nНийлэг\nСаарал\nӨдөр тутам, Аялал",
+      "categories": [
+        337470,
+        337480,
+        337477
+      ],
+      "price": 165000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/aeec9846-60f8-4ade-98ba-9048c9f55cb3.png",
+        "https://cdn.zochil.shop/27bd6b27-fa48-43c0-a07a-de6effdb26c8.png",
+        "https://cdn.zochil.shop/7cb9205f-25c1-4952-be47-014161c90de9.png",
+        "https://cdn.zochil.shop/a27496b9-8230-40c3-a705-2157e7e950e3.png",
+        "https://cdn.zochil.shop/bed30518-5318-4c6b-97e5-e19422cf060d.png",
+        "https://cdn.zochil.shop/70b4b42e-255f-4198-bb61-1d901fcb8fa1.png"
+      ]
+    },
+    {
+      "id": 934675,
+      "name": "Эрэгтэй дөрвөн улирлын гутал",
+      "sku": "66847102",
+      "path": "/products/934675",
+      "shortDescription": "Богино түрийтэй гутал\nХавар/Намар\nАрьсан\nНогоон\nӨдөр тутам, Аялалд өмсөх",
+      "categories": [
+        337470,
+        337480,
+        337477
+      ],
+      "price": 205000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/54678414-7fbe-4f67-b58c-2cdb3c3c09d2.png",
+        "https://cdn.zochil.shop/cba0222a-c71a-4386-b98b-b1f927d1ed3f.png",
+        "https://cdn.zochil.shop/13a16d22-db28-4cdf-9d07-a740cc936ef7.png",
+        "https://cdn.zochil.shop/ebcb4d25-d6db-4e38-96f0-8b6ad5637902.png",
+        "https://cdn.zochil.shop/79dad8ab-eed6-4531-939a-2d66d26951a7.png"
+      ]
+    },
+    {
+      "id": 934670,
+      "name": "Эрэгтэй дөрвөн улирлын гутал",
+      "sku": "66847101",
+      "path": "/products/934670",
+      "shortDescription": "Эрэгтэй дөрвөн улирлын гутал \nБогино түрийтэй, Аялалд өмсөхөд тохиромжтой \nУлирал: Хавар/Намар\nАрьсан материалтай",
+      "categories": [
+        337470,
+        337478
+      ],
+      "price": 205000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/fe104eb8-b11c-40a2-8810-19045355fdd2.png",
+        "https://cdn.zochil.shop/b6328e02-86b7-4902-b47d-1358b9339984.png",
+        "https://cdn.zochil.shop/f42d6504-97ed-49f8-a84e-f79dedd580b6.png",
+        "https://cdn.zochil.shop/7d4582a2-35b9-47bc-ae1a-837119b93a5f.png",
+        "https://cdn.zochil.shop/a81e3394-e488-4754-8a73-a1081c14c9c7.png",
+        "https://cdn.zochil.shop/530188f8-612f-451c-959a-38a61a01c9a5.png",
+        "https://cdn.zochil.shop/02f5dcc2-46b3-4b63-b3b4-1565ff1dcb06.png"
+      ]
+    },
+    {
+      "id": 910703,
+      "name": "Эрэгтэй сандаал",
+      "sku": "66822",
+      "path": "/products/910703",
+      "shortDescription": "✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        330356
+      ],
+      "price": 145000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/20101a9d-7992-4384-a965-e009788387b7.jpg",
+        "https://cdn.zochil.shop/e059f882-f9e9-4198-a347-481129b73ef3.jpg"
+      ]
+    },
+    {
+      "id": 910702,
+      "name": "Эрэгтэй сандаал",
+      "sku": "66821",
+      "path": "/products/910702",
+      "shortDescription": "✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        330356,
+        337479
+      ],
+      "price": 145000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/527de7c5-1a97-474c-9703-b2ac7e42a010.jpg",
+        "https://cdn.zochil.shop/ae9e9fef-69a9-436a-8fea-0c03ac50be1e.jpg"
+      ]
+    },
+    {
+      "id": 910701,
+      "name": "Эрэгтэй гутал",
+      "sku": "6771106",
+      "path": "/products/910701",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        330356,
+        337480
+      ],
+      "price": 130000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/7a8c2c94-2d9b-4644-a2fa-70a19debe243.jpg",
+        "https://cdn.zochil.shop/0b103bf4-eabd-4693-a70c-de08e98351dc.png",
+        "https://cdn.zochil.shop/4906e74c-51ef-4c2d-b7e1-6f110038a657.jpg",
+        "https://cdn.zochil.shop/e18848fc-f542-425a-883d-fa94ab9ccb33.png",
+        "https://cdn.zochil.shop/6620ebb2-0f74-4cc4-bd10-f238adfc9582.png",
+        "https://cdn.zochil.shop/ea63e79a-cafa-4ccc-8693-1748a7eaf89e.png",
+        "https://cdn.zochil.shop/a146ca86-c126-4c0b-ad12-589c6e8ce346.png"
+      ]
+    },
+    {
+      "id": 910700,
+      "name": "Эрэгтэй пүүз",
+      "sku": "6771102",
+      "path": "/products/910700",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        337480,
+        330356
+      ],
+      "price": 130000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/47e76c15-a39b-4eda-ba98-314e36d50c0e.png",
+        "https://cdn.zochil.shop/778a633d-a9af-42bf-8ca2-5a270c9d47c4.png",
+        "https://cdn.zochil.shop/ee22886e-3167-4920-9d01-c4ae31c1a631.png",
+        "https://cdn.zochil.shop/04f948b5-c4ce-4947-a244-06674e579fec.jpg",
+        "https://cdn.zochil.shop/a7a66a3e-759b-4328-a8cb-ae69d439a6aa.jpg",
+        "https://cdn.zochil.shop/29fd7007-cdba-49e9-a3a6-d48b20b01249.png"
+      ]
+    },
+    {
+      "id": 910699,
+      "name": "Эмэгтэй пүүз",
+      "sku": "6786230",
+      "path": "/products/910699",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        332819,
+        337471,
+        330356,
+        337472
+      ],
+      "price": 140000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/288bd7a1-8046-42ab-86ff-8b53fcaf3d03.jpg",
+        "https://cdn.zochil.shop/f8d77af1-1e8f-4868-94e3-05637f81c960.jpg",
+        "https://cdn.zochil.shop/5ccef6e1-9cc5-463f-b1be-a5b49b965d73.jpg",
+        "https://cdn.zochil.shop/ab4d4782-a021-4801-a964-5490c215293e.jpg",
+        "https://cdn.zochil.shop/e7c70436-0c9f-475b-9981-0cba7ebdcb09.jpg"
+      ]
+    },
+    {
+      "id": 910698,
+      "name": "Эрэгтэй гутал",
+      "sku": "6753151",
+      "path": "/products/910698",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй\n✔️ Бороо усны хамгаалалттай",
+      "categories": [
+        337470,
+        330356,
+        337477
+      ],
+      "price": 170000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/2ab0102a-8654-425f-abe5-01ad90dec2a9.jpg",
+        "https://cdn.zochil.shop/88716a2e-97c5-4365-a862-19b669a1a83e.jpg",
+        "https://cdn.zochil.shop/ff04b944-7574-4812-aa7f-9d8b7c5a9529.jpg",
+        "https://cdn.zochil.shop/84cb71f3-0b7f-4e99-8f88-3fa0126bfd8e.jpg",
+        "https://cdn.zochil.shop/776017a3-52c0-4813-8c50-b786860747d7.jpg"
+      ]
+    },
+    {
+      "id": 910697,
+      "name": "Эрэгтэй пүүз",
+      "sku": "6753150",
+      "path": "/products/910697",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        337477,
+        330356
+      ],
+      "price": 170000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/52480b8a-2dc2-43fc-8e36-080ba5eebda2.jpg",
+        "https://cdn.zochil.shop/b270c1de-baa0-4ced-a0f6-56f8a20a0be9.jpg",
+        "https://cdn.zochil.shop/6f54c809-3d03-4b0d-862b-55d73f3d1b86.jpg",
+        "https://cdn.zochil.shop/0a34aa73-ae25-49df-b0fc-1c9815be1df5.jpg",
+        "https://cdn.zochil.shop/90ca242c-efe8-4f2d-8bb1-ce415de8508d.jpg",
+        "https://cdn.zochil.shop/735f380a-4f30-4a34-ab9a-0114372ed269.jpg"
+      ]
+    },
+    {
+      "id": 910696,
+      "name": "Эрэгтэй пүүз",
+      "sku": "6751135",
+      "path": "/products/910696",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        330356,
+        337478,
+        337480
+      ],
+      "price": 165000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/b8f7df3c-e2dc-4113-affe-6e005ca963c7.jpg",
+        "https://cdn.zochil.shop/e4aaf5d6-70d9-4367-a746-e73c78fdea71.jpg",
+        "https://cdn.zochil.shop/94f8eeb2-e540-4940-a403-dda7a9ef4698.jpg",
+        "https://cdn.zochil.shop/25f301a0-82cc-40fa-9d87-74370e2bff11.jpg",
+        "https://cdn.zochil.shop/ee58e7bd-7a56-49cd-a9bc-141d285400bc.jpg"
+      ]
+    },
+    {
+      "id": 910538,
+      "name": "Эрэгтэй пүүз",
+      "sku": "6783186",
+      "path": "/products/910538",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        337480,
+        330356
+      ],
+      "price": 130000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/06219cd2-5c31-4738-970d-00b939b0e930.png",
+        "https://cdn.zochil.shop/50d8c8c2-1860-44d6-abd3-15f37a08f007.png",
+        "https://cdn.zochil.shop/bead4912-4bca-4c26-8463-f036fb81997b.png",
+        "https://cdn.zochil.shop/bec9d258-0a3f-4f67-a93e-61ffd72237c1.png",
+        "https://cdn.zochil.shop/061fbda2-5fca-4737-b5e1-a9baf941fdea.png"
+      ]
+    },
+    {
+      "id": 910537,
+      "name": "Эмэгтэй пүүз",
+      "sku": "6783202",
+      "path": "/products/910537",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        332819,
+        337471,
+        330356,
+        337474,
+        337472
+      ],
+      "price": 130000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/0ae571e6-0159-480b-8f40-c5d0285fb3f9.png",
+        "https://cdn.zochil.shop/bc7d4bfd-658f-4562-a3f6-e503fed0ef11.png",
+        "https://cdn.zochil.shop/d558e8ca-3b01-4624-bffc-4905e4b16006.png",
+        "https://cdn.zochil.shop/23330af1-ee5d-4332-8c30-1bf5f34cdff7.png",
+        "https://cdn.zochil.shop/c173e888-14cf-467b-a047-39e79670f2ed.png"
+      ]
+    },
+    {
+      "id": 910536,
+      "name": "Эмэгтэй сандаал",
+      "sku": "6815173",
+      "path": "/products/910536",
+      "shortDescription": "✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337471,
+        337473,
+        330356
+      ],
+      "price": 99000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/6e0280c9-4ec7-4f03-8224-eeaea2858ba8.jpg",
+        "https://cdn.zochil.shop/5519c03f-7577-4d5c-9a6b-cc871a74fac1.jpg",
+        "https://cdn.zochil.shop/c04735a1-b631-4c34-8dde-6cdccfb310e9.jpg",
+        "https://cdn.zochil.shop/95e83e22-e3ee-4c54-802e-d322e9c69b7e.jpg",
+        "https://cdn.zochil.shop/2cb2875a-b695-4520-b8f4-1abcf718be26.jpg"
+      ]
+    },
+    {
+      "id": 910535,
+      "name": "Эрэгтэй сандаал",
+      "sku": "6815165",
+      "path": "/products/910535",
+      "shortDescription": "✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        337479,
+        330356
+      ],
+      "price": 99000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/9288a693-1ded-4695-8962-17e9f4412254.jpg",
+        "https://cdn.zochil.shop/4eafafa7-898f-43c8-ae42-554dcaeefa0a.jpg",
+        "https://cdn.zochil.shop/a7dde49c-9230-4199-8e9b-a3770c6df188.jpg",
+        "https://cdn.zochil.shop/0bec9101-5bdc-4052-97c9-0eb32e749c5a.jpg",
+        "https://cdn.zochil.shop/fae4c4ba-4dff-4b07-a845-2d9952a4d3f7.jpg"
+      ]
+    },
+    {
+      "id": 910534,
+      "name": "Эрэгтэй сандаал",
+      "sku": "6815167",
+      "path": "/products/910534",
+      "shortDescription": "✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        337479,
+        330356
+      ],
+      "price": 99000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/f7b265cf-2949-4923-8fcf-f83b9e48c34c.jpg",
+        "https://cdn.zochil.shop/8247b174-d655-4e15-ad71-045e71ed6ee3.jpg",
+        "https://cdn.zochil.shop/20bf9a38-9f93-4d1a-9278-199281fe75d8.jpg",
+        "https://cdn.zochil.shop/0fbbfaab-5bca-4a8f-bff5-4084d09ae224.jpg",
+        "https://cdn.zochil.shop/297936da-22fe-4c1b-968a-57a6214c214f.jpg"
+      ]
+    },
+    {
+      "id": 910533,
+      "name": "Эрэгтэй алхалтын пүүз",
+      "sku": "6822168",
+      "path": "/products/910533",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        337480,
+        330356
+      ],
+      "price": 145000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/a5ca73d8-4c1f-4ea9-bd96-b4cada0a0f73.jpg",
+        "https://cdn.zochil.shop/f91a4549-cebb-4d3c-8d89-0609bea92ee7.jpg",
+        "https://cdn.zochil.shop/ccd7d288-69bf-4c41-882f-1774318c31d9.jpg",
+        "https://cdn.zochil.shop/4684eb77-6124-4d7f-8627-36a1c2a1fb9c.jpg",
+        "https://cdn.zochil.shop/8b10ee68-1e51-4488-ba15-8e6b32050fd9.jpg",
+        "https://cdn.zochil.shop/060c4d9c-1ad2-484e-9d70-dec75e3b0ab4.jpg",
+        "https://cdn.zochil.shop/d5d27c4e-cdd5-4fd8-ad49-2095b9f9c9f5.jpg"
+      ]
+    },
+    {
+      "id": 910532,
+      "name": "Эрэгтэй алхалтын пүүз",
+      "sku": "6822170",
+      "path": "/products/910532",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        337480,
+        330356
+      ],
+      "price": 145000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/83a6f7fb-84b5-41c7-ab65-09400425baeb.jpg",
+        "https://cdn.zochil.shop/fee800cd-2957-4e4b-a34f-f63cdf07adc2.jpg",
+        "https://cdn.zochil.shop/4fbe8f4d-d552-49f7-980a-e3f66357f604.jpg",
+        "https://cdn.zochil.shop/52cfc46a-6015-4116-a418-f3a10b090100.jpg",
+        "https://cdn.zochil.shop/95d63658-875f-4ea4-891a-29ab6ac88ceb.jpg",
+        "https://cdn.zochil.shop/7641e251-d2f9-41a9-8d39-c19ecf50898c.jpg"
+      ]
+    },
+    {
+      "id": 910531,
+      "name": "Эрэгтэй алхалтын пүүз",
+      "sku": "6782155",
+      "path": "/products/910531",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        337480,
+        330356
+      ],
+      "price": 110000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/76dc45e9-b73f-4a76-8011-8b0a7298a558.png",
+        "https://cdn.zochil.shop/30e4b5c2-94d5-4792-9a3c-dac183a7c18a.png",
+        "https://cdn.zochil.shop/c16cffe9-e671-493c-9c53-6e173c6d5678.jpg",
+        "https://cdn.zochil.shop/b0798b50-0c6c-4aa4-af1a-80eb46326154.png",
+        "https://cdn.zochil.shop/90c0e855-c2ef-4e37-9fd1-f7ae2ecb2a6f.png"
+      ]
+    },
+    {
+      "id": 910529,
+      "name": "Эмэгтэй сандаалан пүүз",
+      "sku": "6793283",
+      "path": "/products/910529",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        332819,
+        337471,
+        337475,
+        337474,
+        330356
+      ],
+      "price": 140000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/3d046c3e-53d8-441f-bb98-fc2066a515df.jpg",
+        "https://cdn.zochil.shop/af14c706-a777-40f0-b68e-182ecf24037f.jpg",
+        "https://cdn.zochil.shop/3c653670-d0ba-4880-b01f-67a54a8820cc.jpg",
+        "https://cdn.zochil.shop/03dbe8dd-9dc6-41f7-86fa-1260008cea73.jpg",
+        "https://cdn.zochil.shop/ae67d5ee-ceef-44d9-bc02-a9b5ef4cb3d7.jpg"
+      ]
+    },
+    {
+      "id": 910526,
+      "name": "Эрэгтэй сандаал",
+      "sku": "6808186",
+      "path": "/products/910526",
+      "shortDescription": "✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        337479,
+        330356
+      ],
+      "price": 105000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/bbb1ff20-ca99-41e6-b8a2-5010303ec25f.png",
+        "https://cdn.zochil.shop/c71777d4-0352-46d3-822d-7abf1f7d28f3.png",
+        "https://cdn.zochil.shop/d8a40daf-d038-414d-ac27-8b74c0641b67.png",
+        "https://cdn.zochil.shop/51f14695-b24d-4dea-81c3-f89e371afa27.png"
+      ]
+    },
+    {
+      "id": 910524,
+      "name": "Эрэгтэй алхалтын пүүз",
+      "sku": "6830168",
+      "path": "/products/910524",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        337480,
+        330356
+      ],
+      "price": 130000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/ea65d84f-8522-4506-bf48-05fed51f4ea1.jpg",
+        "https://cdn.zochil.shop/99c9f084-f399-430f-95ff-f2b6b6b3d22c.jpg",
+        "https://cdn.zochil.shop/24d9d622-a39a-4b6c-a9e0-3cf9054cd839.png",
+        "https://cdn.zochil.shop/98c6dd9f-57be-4d3b-9f0d-3feaadf6582a.png",
+        "https://cdn.zochil.shop/b0286d58-28f5-49eb-b72a-a1c4de3c32b6.jpg",
+        "https://cdn.zochil.shop/5456663a-8fb6-4ecc-8a8b-859a2b1456cd.png",
+        "https://cdn.zochil.shop/50a1e4b6-2619-46e3-857a-b540a2be4660.jpg"
+      ]
+    },
+    {
+      "id": 910521,
+      "name": "Эрэгтэй алхалтын пүүз",
+      "sku": "6773105",
+      "path": "/products/910521",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        337480,
+        337476,
+        330356
+      ],
+      "price": 99000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/f6cea8b2-7179-4295-b418-5eb98f9737a7.jpg"
+      ]
+    },
+    {
+      "id": 910520,
+      "name": "Эрэгтэй алхалтын пүүз",
+      "sku": "6797102",
+      "path": "/products/910520",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        337480,
+        337478,
+        330356
+      ],
+      "price": 110000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/046fbc98-d505-4c16-b3e9-1cf2c668fb3b.png",
+        "https://cdn.zochil.shop/e929fd29-f9e9-4656-a4df-304e3f120562.png",
+        "https://cdn.zochil.shop/42c261e8-5a44-4e81-bfb0-d5fa96b8e3f2.png"
+      ]
+    },
+    {
+      "id": 910517,
+      "name": "Эрэгтэй алхалтын пүүз",
+      "sku": "6773101",
+      "path": "/products/910517",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        337480,
+        337476,
+        330356
+      ],
+      "price": 99000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/9769d2e0-1464-4c9b-9af2-ea24efc58564.jpg"
+      ]
+    },
+    {
+      "id": 910516,
+      "name": "Эрэгтэй алхалтын пүүз",
+      "sku": "6782153",
+      "path": "/products/910516",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        337480,
+        330356
+      ],
+      "price": 110000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/289920a9-a318-4c3d-97a9-1b79bbcafd7e.png",
+        "https://cdn.zochil.shop/e9f3a4ea-fe35-4021-9a3d-eebb5c390b98.png",
+        "https://cdn.zochil.shop/d0fb718d-e501-44c6-8287-7666efef8cd4.png",
+        "https://cdn.zochil.shop/63162c5d-1ab2-49c5-87e8-af5d73f8eee8.png"
+      ]
+    },
+    {
+      "id": 910514,
+      "name": "Эрэгтэй аялалын гутал",
+      "sku": "6777183",
+      "path": "/products/910514",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        337478,
+        337480,
+        330356
+      ],
+      "price": 130000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/f11fc36b-f3ed-4c00-8c27-931c8b1b149d.jpg",
+        "https://cdn.zochil.shop/378c6111-b48f-494f-a6e7-dcacedca0aa9.jpg",
+        "https://cdn.zochil.shop/732523c4-f476-4ba9-bed5-b609583526ff.jpg",
+        "https://cdn.zochil.shop/45fc8e34-8414-480c-a4bd-dbf84739ae00.jpg",
+        "https://cdn.zochil.shop/d53d6f18-132b-4e04-8eca-49d492fbedbc.jpg",
+        "https://cdn.zochil.shop/87f8f25f-ec36-4d25-aba7-1e4c9f8f118c.jpg"
+      ]
+    },
+    {
+      "id": 910513,
+      "name": "Эрэгтэй аялалын гутал",
+      "sku": "6777181",
+      "path": "/products/910513",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        337480,
+        337478,
+        330356
+      ],
+      "price": 130000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/bee207e2-69b9-4cfa-a58a-a4762d18c57e.jpg",
+        "https://cdn.zochil.shop/ac8e7cc4-22f6-41a9-838c-9ac74c64bb1f.jpg",
+        "https://cdn.zochil.shop/21ab9600-1d71-4b8e-8362-9ebf0c85e127.jpg",
+        "https://cdn.zochil.shop/dd346045-e3a8-4303-a1a3-b0eae131d042.jpg",
+        "https://cdn.zochil.shop/1eff41d8-5f37-491e-9426-18d775989984.jpg"
+      ]
+    },
+    {
+      "id": 910512,
+      "name": "Эмэгтэй алхалтын пүүз",
+      "sku": "6797208",
+      "path": "/products/910512",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        332819,
+        337471,
+        337472,
+        330356
+      ],
+      "price": 110000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/2c0ab1de-fd52-473b-90ae-786c1940288d.png",
+        "https://cdn.zochil.shop/e221d2bd-6922-45fa-aca9-844383bfff4b.png",
+        "https://cdn.zochil.shop/41558ce3-f159-44c6-9896-3b85bd16af2b.png",
+        "https://cdn.zochil.shop/fb9545e4-f66d-41bb-a9ab-e61601a93386.png",
+        "https://cdn.zochil.shop/a3113e66-32eb-499b-b44c-961ac36fa44a.png"
+      ]
+    },
+    {
+      "id": 910511,
+      "name": "Эмэгтэй алхалтын пүүз",
+      "sku": "6782251",
+      "path": "/products/910511",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        332819,
+        337471,
+        337472,
+        330356
+      ],
+      "price": 110000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/91a319e1-bf0f-48fd-8951-0c4dfcad9d6c.jpg",
+        "https://cdn.zochil.shop/f7b9a7d3-ee01-482c-985b-27a90b7e4f0a.png",
+        "https://cdn.zochil.shop/996b0e52-6a60-49fd-bac8-de546f06f5a2.png",
+        "https://cdn.zochil.shop/e0ab7dd9-1681-499d-8899-a88b1ac8510e.png",
+        "https://cdn.zochil.shop/4ca8d937-30e3-47f6-9f36-aadac6653464.png"
+      ]
+    },
+    {
+      "id": 910509,
+      "name": "Эмэгтэй алхалтын пүүз",
+      "sku": "6773201",
+      "path": "/products/910509",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        332819,
+        337471,
+        337475,
+        337472,
+        330356
+      ],
+      "price": 99000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/c9cf202d-7ffb-4a14-959d-912eb1ae481e.png",
+        "https://cdn.zochil.shop/bfcd50ea-9997-4460-9d8b-beb268d6e89e.jpg",
+        "https://cdn.zochil.shop/b0b8e1a5-da17-43d3-bb77-81d6acabc7e8.png"
+      ]
+    },
+    {
+      "id": 910508,
+      "name": "Эмэгтэй аялалын гутал",
+      "sku": "6777233",
+      "path": "/products/910508",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        332819,
+        337471,
+        337474,
+        337472,
+        330356
+      ],
+      "price": 130000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/a30d26a3-a68e-4c9f-885a-612f1cd1b024.png",
+        "https://cdn.zochil.shop/aeb6ff6c-48db-4b05-8d0e-18d691c7e503.png",
+        "https://cdn.zochil.shop/170c5b45-b8c1-48e3-93b8-1e3e1b3d56c7.jpg",
+        "https://cdn.zochil.shop/46b4310e-cd52-4535-8f1e-47d9806004d1.jpg",
+        "https://cdn.zochil.shop/d28dd928-5fa0-4448-ac44-19405b63ef50.jpg",
+        "https://cdn.zochil.shop/3bdd120b-f354-4984-ad4a-406934e0e50d.jpg"
+      ]
+    },
+    {
+      "id": 910507,
+      "name": "Эмэгтэй сандаал",
+      "sku": "6808288",
+      "path": "/products/910507",
+      "shortDescription": "✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️Ул халтирахгүй",
+      "categories": [
+        337471,
+        337473,
+        330356
+      ],
+      "price": 105000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/c8693edc-789e-40fd-b2f1-33b92fb9956d.png",
+        "https://cdn.zochil.shop/e2b19130-2608-4040-b7bf-1e4b5fde558e.png",
+        "https://cdn.zochil.shop/4e1244da-958b-4529-9ce9-5c097de166fe.png",
+        "https://cdn.zochil.shop/1aadb341-7b37-442f-813a-67a3875f3e80.png",
+        "https://cdn.zochil.shop/708b301c-4ef1-4f4b-adeb-1c0f7d5d2b74.png",
+        "https://cdn.zochil.shop/b171b0de-f143-4767-addb-c08441506a6a.png",
+        "https://cdn.zochil.shop/59a09ad7-c409-446a-8ce8-5dda66da5720.png",
+        "https://cdn.zochil.shop/7b377755-c5b2-4000-a516-7aab05ad9756.png"
+      ]
+    },
+    {
+      "id": 910506,
+      "name": "Эмэгтэй алхалтын пүүз",
+      "sku": "6773205",
+      "path": "/products/910506",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        332819,
+        337471,
+        337472,
+        330356
+      ],
+      "price": 99000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/ffc17dce-93d0-4b50-9999-f412c1f7fb9e.png",
+        "https://cdn.zochil.shop/be70f600-e948-478c-95a5-658409416d8f.png",
+        "https://cdn.zochil.shop/ee8cfdf3-00d3-44f1-a222-153c0677e22a.png",
+        "https://cdn.zochil.shop/58941a09-9979-4c6f-ae4e-8762af3909c2.jpg"
+      ]
+    },
+    {
+      "id": 910504,
+      "name": "Эрэгтэй аялалын гутал",
+      "sku": "6790181",
+      "path": "/products/910504",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой",
+      "categories": [
+        337470,
+        337480,
+        337478,
+        330356
+      ],
+      "price": 140000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/ee9d058e-2ce6-41dc-aeda-414c3ede6653.png",
+        "https://cdn.zochil.shop/cae3c14f-2e83-4d74-bc20-f0d72abf8138.png",
+        "https://cdn.zochil.shop/0855c730-5938-483a-b5da-8e7e31d0e19c.png",
+        "https://cdn.zochil.shop/453ede7a-012c-4b80-b505-e51fb30ff2f3.png",
+        "https://cdn.zochil.shop/bfe212c4-3858-42e1-99fd-4f5b4fb9c382.png"
+      ]
+    },
+    {
+      "id": 910503,
+      "name": "Эрэгтэй алхалтын пүүз",
+      "sku": "6829113",
+      "path": "/products/910503",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой",
+      "categories": [
+        337470,
+        337480,
+        330356
+      ],
+      "price": 115000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/57bc70c2-582b-4596-af96-c5f2a70422b0.jpg",
+        "https://cdn.zochil.shop/45ef99df-30d9-4b01-a8f0-8db107e2921d.jpg",
+        "https://cdn.zochil.shop/ead771a3-8420-4a58-a977-3c89a55c8c7e.jpg",
+        "https://cdn.zochil.shop/7fecf438-cf11-47c3-8851-24de957d97ad.jpg"
+      ]
+    },
+    {
+      "id": 910501,
+      "name": "Эрэгтэй усны хамгаалалттай пүүз",
+      "sku": "6733107",
+      "path": "/products/910501",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой",
+      "categories": [
+        337470,
+        337477,
+        330356
+      ],
+      "price": 160000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/c7bd1985-8324-44fb-b5fb-bfe838ae75a7.jpg",
+        "https://cdn.zochil.shop/5d8de20f-ba9e-4509-9391-f20ff1071849.jpg",
+        "https://cdn.zochil.shop/42937368-87df-48c1-b125-41dfc80b4b20.jpg",
+        "https://cdn.zochil.shop/7d73ee6f-bec4-4fd3-a529-a6e5cbeae60e.jpg",
+        "https://cdn.zochil.shop/8fa46bea-0d55-4410-9d05-dcb8b1b9918e.jpg",
+        "https://cdn.zochil.shop/b28cae39-80ba-4ea6-832d-c89b973ba2c0.jpg",
+        "https://cdn.zochil.shop/acee3261-e415-48e6-9844-a647ab8a8b3c.jpg",
+        "https://cdn.zochil.shop/63ead3c0-0aa8-4285-97ba-60a2963f7d01.jpg"
+      ]
+    },
+    {
+      "id": 910500,
+      "name": "Эрэгтэй алхалтын пүүз",
+      "sku": "6792189",
+      "path": "/products/910500",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        337480,
+        330356
+      ],
+      "price": 140000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/d4f7b8cc-05d9-4e01-9521-e35314e7ab2e.jpg",
+        "https://cdn.zochil.shop/0dab64c4-b624-4d3f-9917-58693ffae914.jpg",
+        "https://cdn.zochil.shop/6ff0414d-718a-4ea1-88e1-e46f9c71167b.jpg",
+        "https://cdn.zochil.shop/1d842840-1a1e-4454-a07f-94736253367f.jpg",
+        "https://cdn.zochil.shop/5c12f27b-5d89-431d-8df3-6048ddf129d2.jpg",
+        "https://cdn.zochil.shop/d7d62284-71b5-447f-b881-7e9f87c6ff8a.jpg"
+      ]
+    },
+    {
+      "id": 910498,
+      "name": "Эрэгтэй сандаалан пүүз",
+      "sku": "6793180",
+      "path": "/products/910498",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        337476,
+        330356,
+        337480
+      ],
+      "price": 140000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/3ec805d3-734c-4be1-af69-14d478500c7c.jpg",
+        "https://cdn.zochil.shop/26d593c9-d63f-47b4-a9d1-b35e4d4db979.jpg",
+        "https://cdn.zochil.shop/ccdef804-7c27-4358-ab66-c9dbda94e801.jpg",
+        "https://cdn.zochil.shop/418eea23-e804-42e0-90a3-fc1163ec5c20.jpg",
+        "https://cdn.zochil.shop/65e8e032-ca92-4df8-be9b-506c993fe297.jpg"
+      ]
+    },
+    {
+      "id": 910497,
+      "name": "Алхалтын пүүз",
+      "sku": "6825107",
+      "path": "/products/910497",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        337480,
+        330356
+      ],
+      "price": 95000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/a672e7a8-0e79-47ad-86be-2d76150c6374.png",
+        "https://cdn.zochil.shop/3655a6ce-ef5c-4568-b476-954773d9f643.png",
+        "https://cdn.zochil.shop/383d7448-2b54-48d1-ab46-e648bba48213.png",
+        "https://cdn.zochil.shop/f5dc5f80-ef07-4335-9129-d56a42e5597b.png",
+        "https://cdn.zochil.shop/a40d825f-c1ba-4f26-a5b3-df02206ebfd5.png",
+        "https://cdn.zochil.shop/7d6fdf8d-af9c-4c04-83f5-010bcd0e0061.png",
+        "https://cdn.zochil.shop/b56e18eb-fb99-491d-9ee5-ac22c0b8372c.png"
+      ]
+    },
+    {
+      "id": 910496,
+      "name": "Алхалтын пүүз",
+      "sku": "6825110",
+      "path": "/products/910496",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        337470,
+        337480,
+        330356
+      ],
+      "price": 95000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/03c87c65-947b-49ed-a69c-d26baa61b975.png",
+        "https://cdn.zochil.shop/750474c1-f303-495c-a1f2-dd6ab345fd6c.png",
+        "https://cdn.zochil.shop/b7256911-7fe9-4fd3-ba51-5d9a256f475d.png",
+        "https://cdn.zochil.shop/21047a43-cd3c-4f1d-a4d5-872dd22fc13b.png",
+        "https://cdn.zochil.shop/091e5b7c-833b-45cc-8fa2-90cc804e8f34.png",
+        "https://cdn.zochil.shop/27fb838a-4c3f-47c0-813a-ce754d6ca2d7.png"
+      ]
+    },
+    {
+      "id": 891410,
+      "name": "Эрэгтэй өдөр тутмын гутал",
+      "sku": "6718103",
+      "path": "/products/891410",
+      "shortDescription": "“Нэг гутал = Гурван хэрэглээ”\nӨдөр тутамд ч, ууланд ч, аялалд ч өмсөхөд тохиромжтой\n✔️ Хөнгөн\n✔️ Хөлд эвтэйхэн\n✔️ Агаар нэвтэрнэ\n✔️Хуруу зуузайны хамгаалалттай\n✔️Ул халтирахгүй",
+      "categories": [
+        330356,
+        330357,
+        330368,
+        337470,
+        337480,
+        337478
+      ],
+      "price": 149000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/31a64485-439c-4e49-91ab-fc480832e6ed.jpg",
+        "https://cdn.zochil.shop/c8162f5f-9abe-4863-a7d6-98b0d87f1f56.jpg",
+        "https://cdn.zochil.shop/eb7eea2e-2345-443b-b3a6-6737d2ae2ffe.jpg",
+        "https://cdn.zochil.shop/fa672df9-1602-45d9-8c69-9f07ccbae67f.jpg",
+        "https://cdn.zochil.shop/fbf07aa0-a577-4447-9855-3d443de045ac.jpg",
+        "https://cdn.zochil.shop/6690fe72-76a0-4380-abe6-4aeafc6b88d3.jpg",
+        "https://cdn.zochil.shop/1c384060-a992-4f50-8f3d-b5072875b289.jpg"
+      ]
+    },
+    {
+      "id": 891409,
+      "name": "Эрэгтэй алхалтын пүүз",
+      "sku": "6718101",
+      "path": "/products/891409",
+      "shortDescription": "аялал, алхалт, өдөр тутам",
+      "categories": [
+        330356,
+        330357,
+        330368,
+        337470,
+        337480
+      ],
+      "price": 149000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/b37559f2-f9d4-4f7a-9cc9-53dfc09b9f27.jpg",
+        "https://cdn.zochil.shop/976d0fa3-eb85-442f-8062-005dcc0a9e73.jpg",
+        "https://cdn.zochil.shop/5837cc8d-6c60-42b0-a117-37d4d8fb072c.jpg",
+        "https://cdn.zochil.shop/b7240c3e-b4e8-41c8-a7e8-7e78f2699f52.jpg",
+        "https://cdn.zochil.shop/d1ea7a13-493c-4b7f-9720-45bcd4f5557c.jpg",
+        "https://cdn.zochil.shop/b2e97870-69df-4e2a-be1c-8a3271371538.jpg",
+        "https://cdn.zochil.shop/6dd170cf-0ef5-42e5-9eef-5da498463128.jpg",
+        "https://cdn.zochil.shop/812a62d8-d2f1-4f3e-8aab-d07fae7884fa.jpg"
+      ]
+    },
+    {
+      "id": 891408,
+      "name": "Эрэгтэй алхалтын пүүз",
+      "sku": "6701102",
+      "path": "/products/891408",
+      "shortDescription": "Аялал, алхалт, өдөр тутам",
+      "categories": [
+        330356,
+        330357,
+        330368,
+        337470,
+        337480
+      ],
+      "price": 110000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/f93ce032-dbed-44b2-b0fd-7899a6eaf530.jpg",
+        "https://cdn.zochil.shop/cce11983-80d6-4ace-a0ec-6c1eeccdfec5.jpg",
+        "https://cdn.zochil.shop/1fd46e78-5f07-4dd2-9ad8-cfee50d1281e.jpg",
+        "https://cdn.zochil.shop/7eccec87-dacf-4f66-86ae-6fea7366112a.jpg",
+        "https://cdn.zochil.shop/5805a537-f8e2-45c8-a75c-68646792b043.jpg"
+      ]
+    },
+    {
+      "id": 891379,
+      "name": "Эрэгтэй алхалтын пүүз",
+      "sku": "6701103",
+      "path": "/products/891379",
+      "shortDescription": "аялал, алхалт, өдөр тутам",
+      "categories": [
+        330363,
+        330362,
+        330366,
+        330357,
+        330356,
+        337470,
+        337480
+      ],
+      "price": 115000,
+      "sale": null,
+      "featured": false,
+      "images": [
+        "https://cdn.zochil.shop/eb0c1bb3-fd99-4036-9059-57eaceff7f41.jpg",
+        "https://cdn.zochil.shop/620ee254-738f-4122-8314-2f16c5535a77.jpg",
+        "https://cdn.zochil.shop/d80368b6-2476-43f0-ab6d-5bf1b57b5871.jpg",
+        "https://cdn.zochil.shop/83a5ba14-9771-4126-a4e6-a18d19ddbc97.jpg",
+        "https://cdn.zochil.shop/4ccfc62b-babe-4b4d-83ee-247f9fe1a8c0.jpg",
+        "https://cdn.zochil.shop/ab70e2cf-dbf2-43b3-ab98-aa35eaa5f88d.jpg",
+        "https://cdn.zochil.shop/d7b061c9-3f40-40a0-9480-fa6cd7a17287.jpg"
+      ]
+    }
+  ]
+}
