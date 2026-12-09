@@ -1,0 +1,158 @@
+:root,
+[data-theme="day"] {
+  --bg: #e4dfd6;
+  --bg-elevated: #dad4c8;
+  --surface: #eeeae1;
+  --surface-strong: #e1dbd0;
+  --ink: #161b18;
+  --ink-muted: #505953;
+  --accent: #c84b24;
+  --accent-bright: #df5c33;
+  --accent-soft: rgba(200, 75, 36, 0.12);
+  --forest: #243c32;
+  --border: rgba(22, 27, 24, 0.13);
+  --border-strong: rgba(200, 75, 36, 0.34);
+  --glass: rgba(19, 25, 22, 0.9);
+  --shadow: 0 20px 48px -24px rgba(18, 24, 20, 0.3);
+  color-scheme: light;
+}
+
+[data-theme="night"] {
+  --bg: #0f1311;
+  --bg-elevated: #161c19;
+  --surface: #1c2420;
+  --surface-strong: #252f2a;
+  --ink: #f1eee7;
+  --ink-muted: #aab5ae;
+  --accent: #eb653b;
+  --accent-bright: #f57c56;
+  --accent-soft: rgba(235, 101, 59, 0.16);
+  --forest: #2f5243;
+  --border: rgba(241, 238, 231, 0.12);
+  --border-strong: rgba(235, 101, 59, 0.4);
+  --glass: rgba(15, 19, 17, 0.92);
+  --shadow: 0 24px 56px -22px rgba(0, 0, 0, 0.72);
+  color-scheme: dark;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  margin: 0;
+  font-family: "Onest Variable", "Onest", system-ui, -apple-system, sans-serif;
+  background: var(--bg);
+  color: var(--ink);
+  overflow-x: hidden;
+  transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+a {
+  color: inherit;
+  text-decoration: none;
+}
+
+button,
+input,
+select {
+  font: inherit;
+  color: inherit;
+}
+
+.desktop-nav {
+  display: flex;
+  align-items: center;
+  gap: 1.4rem;
+}
+
+@media (max-width: 768px) {
+  .desktop-nav {
+    display: none;
+  }
+}
+
+/* Editorial Alpine Hero */
+.editorial-hero {
+  background: linear-gradient(155deg, #121815 0%, #1d2923 58%, #151a17 100%);
+  color: #f4f1ea;
+  border-bottom: 1px solid rgba(244, 241, 234, 0.12);
+}
+
+/* Subtle restrained image depth on hover */
+.lookbook-tile {
+  position: relative;
+  overflow: hidden;
+  border-radius: 18px;
+  border: 1px solid rgba(244, 241, 234, 0.14);
+  background: #1f2823;
+  cursor: pointer;
+  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.3s ease;
+}
+
+.lookbook-tile img {
+  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.lookbook-tile:hover {
+  transform: translateY(-4px);
+  border-color: rgba(235, 101, 59, 0.55);
+}
+
+.lookbook-tile:hover img {
+  transform: scale(1.05);
+}
+
+/* Product cards */
+.product-card {
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.product-card:hover {
+  transform: translateY(-4px);
+  border-color: var(--border-strong);
+  box-shadow: var(--shadow);
+}
+
+.btn-primary {
+  background: var(--accent);
+  color: #fff9f6;
+  border: none;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.btn-primary:hover {
+  background: var(--accent-bright);
+  transform: translateY(-1px);
+}
+
+.btn-ghost {
+  background: var(--surface);
+  color: var(--ink);
+  border: 1px solid var(--border);
+  cursor: pointer;
+  transition: border-color 0.2s ease, background-color 0.2s ease;
+}
+
+.btn-ghost:hover {
+  border-color: var(--border-strong);
+  background: var(--surface-strong);
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .lookbook-tile,
+  .lookbook-tile img,
+  .product-card,
+  .btn-primary,
+  .btn-ghost {
+    transition: none !important;
+    transform: none !important;
+  }
+}
