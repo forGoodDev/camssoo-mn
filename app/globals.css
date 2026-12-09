@@ -1,37 +1,37 @@
 :root,
 [data-theme="day"] {
-  --bg: #e4dfd6;
-  --bg-elevated: #dad4c8;
-  --surface: #eeeae1;
-  --surface-strong: #e1dbd0;
-  --ink: #161b18;
-  --ink-muted: #505953;
-  --accent: #c84b24;
-  --accent-bright: #df5c33;
-  --accent-soft: rgba(200, 75, 36, 0.12);
-  --forest: #243c32;
-  --border: rgba(22, 27, 24, 0.13);
-  --border-strong: rgba(200, 75, 36, 0.34);
-  --glass: rgba(19, 25, 22, 0.9);
-  --shadow: 0 20px 48px -24px rgba(18, 24, 20, 0.3);
+  --bg: #dde1e7;
+  --bg-elevated: #cfd5df;
+  --surface: #e8ecf2;
+  --surface-strong: #d8dee8;
+  --ink: #11151d;
+  --ink-muted: #4a5364;
+  --accent: #d93829;
+  --accent-bright: #f04b3a;
+  --accent-soft: rgba(217, 56, 41, 0.12);
+  --steel: #2563eb;
+  --border: rgba(17, 21, 29, 0.12);
+  --border-strong: rgba(217, 56, 41, 0.36);
+  --glass: rgba(13, 17, 24, 0.9);
+  --shadow: 0 22px 52px -22px rgba(13, 17, 24, 0.32);
   color-scheme: light;
 }
 
 [data-theme="night"] {
-  --bg: #0f1311;
-  --bg-elevated: #161c19;
-  --surface: #1c2420;
-  --surface-strong: #252f2a;
-  --ink: #f1eee7;
-  --ink-muted: #aab5ae;
-  --accent: #eb653b;
-  --accent-bright: #f57c56;
-  --accent-soft: rgba(235, 101, 59, 0.16);
-  --forest: #2f5243;
-  --border: rgba(241, 238, 231, 0.12);
-  --border-strong: rgba(235, 101, 59, 0.4);
-  --glass: rgba(15, 19, 17, 0.92);
-  --shadow: 0 24px 56px -22px rgba(0, 0, 0, 0.72);
+  --bg: #0c0f15;
+  --bg-elevated: #131822;
+  --surface: #181f2c;
+  --surface-strong: #212a3b;
+  --ink: #f2f5fa;
+  --ink-muted: #9aa6ba;
+  --accent: #f04b3a;
+  --accent-bright: #ff6757;
+  --accent-soft: rgba(240, 75, 58, 0.16);
+  --steel: #3b82f6;
+  --border: rgba(242, 245, 250, 0.12);
+  --border-strong: rgba(240, 75, 58, 0.42);
+  --glass: rgba(10, 13, 19, 0.92);
+  --shadow: 0 26px 60px -20px rgba(0, 0, 0, 0.78);
   color-scheme: dark;
 }
 
@@ -76,60 +76,124 @@ select {
   }
 }
 
-/* Editorial Alpine Hero */
+/* Sleek Charcoal-Steel Hero with Subtle Topographic Grid & Spotlight */
 .editorial-hero {
-  background: linear-gradient(155deg, #121815 0%, #1d2923 58%, #151a17 100%);
-  color: #f4f1ea;
-  border-bottom: 1px solid rgba(244, 241, 234, 0.12);
-}
-
-/* Subtle restrained image depth on hover */
-.lookbook-tile {
+  background:
+    radial-gradient(circle at 75% 32%, rgba(240, 75, 58, 0.24), transparent 46%),
+    radial-gradient(circle at 20% 80%, rgba(59, 130, 246, 0.18), transparent 45%),
+    repeating-linear-gradient(
+      90deg,
+      rgba(255, 255, 255, 0.025) 0px,
+      rgba(255, 255, 255, 0.025) 1px,
+      transparent 1px,
+      transparent 64px
+    ),
+    linear-gradient(150deg, #0b0e14 0%, #151b26 55%, #0e121a 100%);
+  color: #f4f7fc;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1);
   position: relative;
   overflow: hidden;
-  border-radius: 18px;
-  border: 1px solid rgba(244, 241, 234, 0.14);
-  background: #1f2823;
-  cursor: pointer;
-  transition: transform 0.4s cubic-bezier(0.22, 1, 0.36, 1),
-    border-color 0.3s ease;
 }
 
-.lookbook-tile img {
-  transition: transform 0.55s cubic-bezier(0.22, 1, 0.36, 1);
+/* 3D Levitating Boot Pedestal */
+.boot-stage-wrap {
+  perspective: 1100px;
 }
 
-.lookbook-tile:hover {
-  transform: translateY(-4px);
-  border-color: rgba(235, 101, 59, 0.55);
+.boot-stage {
+  transform-style: preserve-3d;
+  transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+  will-change: transform;
 }
 
-.lookbook-tile:hover img {
-  transform: scale(1.05);
+.boot-levitate {
+  animation: bootFloat 4.8s ease-in-out infinite;
+  transform-style: preserve-3d;
 }
 
-/* Product cards */
+@keyframes bootFloat {
+  0%, 100% {
+    transform: translateY(0px) rotateZ(-2deg) scale(1);
+  }
+  50% {
+    transform: translateY(-14px) rotateZ(1.5deg) scale(1.03);
+  }
+}
+
+.boot-shadow {
+  width: 68%;
+  height: 22px;
+  margin: -10px auto 0;
+  border-radius: 999px;
+  background: radial-gradient(ellipse at center, rgba(0, 0, 0, 0.65) 0%, transparent 72%);
+  animation: shadowPulse 4.8s ease-in-out infinite;
+}
+
+@keyframes shadowPulse {
+  0%, 100% {
+    transform: scale(1);
+    opacity: 0.72;
+  }
+  50% {
+    transform: scale(0.82);
+    opacity: 0.42;
+  }
+}
+
+/* Animated Marquee */
+.marquee-track {
+  display: flex;
+  width: max-content;
+  gap: 2.5rem;
+  animation: marquee 24s linear infinite;
+}
+
+@keyframes marquee {
+  0% { transform: translateX(0); }
+  100% { transform: translateX(-50%); }
+}
+
+/* Product cards with sheen sweep */
 .product-card {
-  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+  position: relative;
+  overflow: hidden;
+  transition: transform 0.28s cubic-bezier(0.22, 1, 0.36, 1),
+    border-color 0.25s ease,
+    box-shadow 0.28s ease;
 }
 
 .product-card:hover {
-  transform: translateY(-4px);
+  transform: translateY(-5px);
   border-color: var(--border-strong);
   box-shadow: var(--shadow);
 }
 
+.product-card::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(115deg, transparent 25%, rgba(255, 255, 255, 0.14) 50%, transparent 75%);
+  transform: translateX(-120%);
+  transition: transform 0.65s ease;
+  pointer-events: none;
+}
+
+.product-card:hover::after {
+  transform: translateX(120%);
+}
+
 .btn-primary {
-  background: var(--accent);
-  color: #fff9f6;
+  background: linear-gradient(135deg, #d93829, #f05a3a);
+  color: #fff9f7;
   border: none;
   cursor: pointer;
-  transition: background-color 0.2s ease, transform 0.2s ease;
+  transition: transform 0.2s ease, box-shadow 0.25s ease, filter 0.2s ease;
 }
 
 .btn-primary:hover {
-  background: var(--accent-bright);
-  transform: translateY(-1px);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px -8px rgba(240, 75, 58, 0.55);
+  filter: brightness(1.06);
 }
 
 .btn-ghost {
@@ -137,19 +201,25 @@ select {
   color: var(--ink);
   border: 1px solid var(--border);
   cursor: pointer;
-  transition: border-color 0.2s ease, background-color 0.2s ease;
+  transition: border-color 0.2s ease, background-color 0.2s ease, transform 0.2s ease;
 }
 
 .btn-ghost:hover {
   border-color: var(--border-strong);
   background: var(--surface-strong);
+  transform: translateY(-1px);
 }
 
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
-  .lookbook-tile,
-  .lookbook-tile img,
+  .boot-levitate,
+  .boot-shadow,
+  .marquee-track {
+    animation: none !important;
+  }
+  .boot-stage,
   .product-card,
+  .product-card::after,
   .btn-primary,
   .btn-ghost {
     transition: none !important;

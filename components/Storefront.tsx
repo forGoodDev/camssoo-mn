@@ -44,6 +44,8 @@ const SEASON_FILTERS = [
 
 export default function Storefront() {
   const [theme, setTheme] = useState<"day" | "night">("day");
+  const [heroIdx, setHeroIdx] = useState(0);
+  const [tilt, setTilt] = useState({ rx: 0, ry: 0 });
   const [selectedCat, setSelectedCat] = useState<number | "all">("all");
   const [seasonKey, setSeasonKey] = useState<string>("all");
   const [search, setSearch] = useState("");
@@ -155,6 +157,14 @@ export default function Storefront() {
   const subtotal = cart.reduce((sum, i) => sum + effectivePrice(i.product) * i.qty, 0);
 
   const lookbook = featuredProducts.slice(0, 4);
+  const heroBoot = lookbook[heroIdx] ?? catalog.products[0];
+
+  const handleBootMove = (e: React.MouseEvent<HTMLDivElement>) => {
+    const rect = e.currentTarget.getBoundingClientRect();
+    const x = (e.clientX - rect.left) / rect.width - 0.5;
+    const y = (e.clientY - rect.top) / rect.height - 0.5;
+    setTilt({ rx: -y * 12, ry: x * 14 });
+  };
 
   return (
     <div style={{ minHeight: "100vh" }}>
@@ -383,55 +393,190 @@ export default function Storefront() {
               </div>
             </div>
 
-            {/* Clean 2x2 Editorial Lookbook Grid */}
-            <div
-              style={{
-                display: "grid",
-                gridTemplateColumns: "repeat(2, minmax(0, 1fr))",
-                gap: "0.85rem",
-              }}
-            >
-              {lookbook.map((item) => (
+            {/* Sleek 3D Levitating Boot Pedestal — Full Uncropped Shoe */}
+            {heroBoot && (
+              <div
+                className="boot-stage-wrap"
+                onMouseMove={handleBootMove}
+                onMouseLeave={() => setTilt({ rx: 0, ry: 0 })}
+              >
                 <div
-                  key={item.id}
-                  className="lookbook-tile"
-                  onClick={() => openModal(item)}
+                  className="boot-stage"
+                  style={{
+                    transform: `rotateX(${tilt.rx}deg) rotateY(${tilt.ry}deg)`,
+                    background: "rgba(21, 27, 38, 0.85)",
+                    border: "1px solid rgba(255, 255, 255, 0.14)",
+                    borderRadius: "24px",
+                    padding: "1.4rem",
+                    boxShadow: "0 28px 64px -20px rgba(0, 0, 0, 0.72)",
+                  }}
                 >
-                  <div style={{ aspectRatio: "1 / 1", overflow: "hidden", background: "#232d28" }}>
-                    {item.images[0] && (
+                  <div
+                    style={{
+                      display: "flex",
+                      justifyContent: "space-between",
+                      alignItems: "center",
+                      marginBottom: "0.75rem",
+                    }}
+                  >
+                    <span
+                      style={{
+                        background: "rgba(240, 75, 58, 0.18)",
+                        border: "1px solid rgba(240, 75, 58, 0.45)",
+                        color: "#ff8c7e",
+                        padding: "0.28rem 0.75rem",
+                        borderRadius: "999px",
+                        fontSize: "0.75rem",
+                        fontWeight: 700,
+                      }}
+                    >
+                      3D SHOWCASE · FULL VIEW
+                    </span>
+                    <span style={{ fontSize: "0.78rem", color: "#9aa6ba" }}>
+                      {heroBoot.sku ? `#${heroBoot.sku}` : "Camssoo"}
+                    </span>
+                  </div>
+
+                  {/* Full uncropped levitating boot */}
+                  <div
+                    onClick={() => openModal(heroBoot)}
+                    style={{
+                      aspectRatio: "16 / 11",
+                      display: "flex",
+                      alignItems: "center",
+                      justifyContent: "center",
+                      padding: "0.75rem",
+                      cursor: "pointer",
+                    }}
+                  >
+                    {heroBoot.images[0] && (
                       <img
-                        src={item.images[0]}
-                        alt={item.name}
-                        style={{ width: "100%", height: "100%", objectFit: "cover" }}
+                        src={heroBoot.images[0]}
+                        alt={heroBoot.name}
+                        className="boot-levitate"
+                        style={{
+                          maxWidth: "100%",
+                          maxHeight: "100%",
+                          width: "auto",
+                          height: "auto",
+                          objectFit: "contain",
+                          filter: "drop-shadow(0 22px 24px rgba(0, 0, 0, 0.55))",
+                        }}
                       />
                     )}
                   </div>
+                  <div className="boot-shadow" aria-hidden="true" />
+
                   <div
                     style={{
-                      padding: "0.7rem 0.8rem",
-                      background: "rgba(18, 24, 21, 0.92)",
+                      display: "flex",
+                      justifyContent: "space-between",
+                      alignItems: "flex-end",
+                      gap: "0.75rem",
+                      marginTop: "1rem",
+                      flexWrap: "wrap",
                     }}
                   >
-                    <div
+                    <div>
+                      <div style={{ fontWeight: 700, fontSize: "1.05rem" }}>{heroBoot.name}</div>
+                      <div style={{ fontWeight: 700, fontSize: "1.2rem", color: "#ff6757", marginTop: 2 }}>
+                        {formatMnt(effectivePrice(heroBoot))}
+                      </div>
+                    </div>
+                    <button
+                      type="button"
+                      onClick={() => addToCart(heroBoot)}
+                      className="btn-primary"
                       style={{
-                        fontSize: "0.82rem",
+                        padding: "0.6rem 1.1rem",
+                        borderRadius: "999px",
+                        fontSize: "0.84rem",
                         fontWeight: 600,
-                        whiteSpace: "nowrap",
-                        overflow: "hidden",
-                        textOverflow: "ellipsis",
+                        display: "inline-flex",
+                        alignItems: "center",
+                        gap: "0.35rem",
                       }}
                     >
-                      {item.name}
-                    </div>
-                    <div style={{ fontSize: "0.84rem", fontWeight: 700, color: "#f08a65", marginTop: 2 }}>
-                      {formatMnt(effectivePrice(item))}
-                    </div>
+                      <Plus size={15} />
+                      <span>Сагсанд</span>
+                    </button>
+                  </div>
+
+                  {/* 4 Full-Shoe Thumbnail Switchers */}
+                  <div
+                    style={{
+                      display: "grid",
+                      gridTemplateColumns: "repeat(4, minmax(0, 1fr))",
+                      gap: "0.55rem",
+                      marginTop: "1rem",
+                    }}
+                  >
+                    {lookbook.map((item, idx) => (
+                      <button
+                        key={item.id}
+                        type="button"
+                        onClick={() => setHeroIdx(idx)}
+                        aria-label={`Загвар ${idx + 1}: ${item.name}`}
+                        style={{
+                          aspectRatio: "4 / 3",
+                          borderRadius: "10px",
+                          padding: "0.25rem",
+                          background: "rgba(255, 255, 255, 0.06)",
+                          border: `2px solid ${idx === heroIdx ? "#f04b3a" : "rgba(255, 255, 255, 0.12)"}`,
+                          cursor: "pointer",
+                          display: "flex",
+                          alignItems: "center",
+                          justifyContent: "center",
+                        }}
+                      >
+                        {item.images[0] && (
+                          <img
+                            src={item.images[0]}
+                            alt={item.name}
+                            style={{ maxWidth: "100%", maxHeight: "100%", objectFit: "contain" }}
+                          />
+                        )}
+                      </button>
+                    ))}
                   </div>
                 </div>
-              ))}
-            </div>
+              </div>
+            )}
           </div>
         </section>
+
+        {/* Animated Marquee Strip */}
+        <div
+          style={{
+            borderBottom: "1px solid var(--border)",
+            background: "var(--surface)",
+            padding: "0.75rem 0",
+            overflow: "hidden",
+          }}
+        >
+          <div className="marquee-track">
+            {[0, 1].map((dup) => (
+              <div
+                key={dup}
+                style={{
+                  display: "flex",
+                  alignItems: "center",
+                  gap: "2.5rem",
+                  fontSize: "0.86rem",
+                  fontWeight: 600,
+                  color: "var(--ink-muted)",
+                  whiteSpace: "nowrap",
+                }}
+              >
+                <span>✦ CAMSSOO АЛБАН ЁСНЫ ДИСТРИБЬЮТЕР</span>
+                <span>✦ УС, ЦАСНЫ ХАМГААЛАЛТ</span>
+                <span>✦ ХАЛТИРДАГГҮЙ БАТ БӨХ УЛ</span>
+                <span>✦ {catalog.products.length} БЭЛЭН ЗАГВАР</span>
+                <span>✦ CENTRAL MALL ХАЖУУД ШОУРҮҮМ</span>
+              </div>
+            ))}
+          </div>
+        </div>
 
         {/* Brand Specs Strip */}
         <section
@@ -635,11 +780,15 @@ export default function Storefront() {
                 <div
                   onClick={() => openModal(p)}
                   style={{
-                    aspectRatio: "1 / 1",
+                    aspectRatio: "4 / 3",
                     background: "var(--bg-elevated)",
                     borderRadius: "12px",
                     overflow: "hidden",
                     cursor: "pointer",
+                    padding: "0.6rem",
+                    display: "flex",
+                    alignItems: "center",
+                    justifyContent: "center",
                   }}
                 >
                   {p.images[0] ? (
@@ -647,7 +796,7 @@ export default function Storefront() {
                       src={p.images[0]}
                       alt={p.name}
                       loading="lazy"
-                      style={{ width: "100%", height: "100%", objectFit: "cover" }}
+                      style={{ maxWidth: "100%", maxHeight: "100%", objectFit: "contain" }}
                     />
                   ) : (
                     <div style={{ width: "100%", height: "100%", display: "grid", placeItems: "center", color: "var(--ink-muted)", fontSize: "0.8rem" }}>
@@ -830,12 +979,23 @@ export default function Storefront() {
             </button>
 
             <div>
-              <div style={{ aspectRatio: "1 / 1", background: "var(--bg-elevated)", borderRadius: "14px", overflow: "hidden" }}>
+              <div
+                style={{
+                  aspectRatio: "4 / 3",
+                  background: "var(--bg-elevated)",
+                  borderRadius: "14px",
+                  overflow: "hidden",
+                  padding: "0.75rem",
+                  display: "flex",
+                  alignItems: "center",
+                  justifyContent: "center",
+                }}
+              >
                 {activeProduct.images[activeImgIdx] && (
                   <img
                     src={activeProduct.images[activeImgIdx]}
                     alt={activeProduct.name}
-                    style={{ width: "100%", height: "100%", objectFit: "cover" }}
+                    style={{ maxWidth: "100%", maxHeight: "100%", objectFit: "contain" }}
                   />
                 )}
               </div>
